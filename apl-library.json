@@ -1,20 +1,20 @@
 {
-  "name": "bridgebase",
-  "package": "bridgebase",
-  "version": "1.0.0",
-  "title": "مكتبة bridgebase — مكتبة bridgebase للغة APL للغة APL",
-  "description": "مكتبة bridgebase للغة APL. كلمات عربية للغة APL تلف حزمة bridgebase.",
-  "entry": "bridgebase_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bridgebase"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bridgebase"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bridgebase"
+ "name": "bridgebase",
+ "package": "bridgebase",
+ "version": "1.0.0",
+ "title": "مكتبة bridgebase للغة APL",
+ "description": "مكتبة bridgebase للغة APL. كلمات عربية للغة APL تلف حزمة bridgebase.",
+ "entry": "bridgebase_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bridgebase"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bridgebase"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bridgebase"
 }
