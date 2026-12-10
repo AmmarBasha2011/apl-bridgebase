@@ -3,7 +3,7 @@
  "package": "bridgebase",
  "version": "1.0.0",
  "title": "مكتبة bridgebase للغة APL",
- "description": "مكتبة bridgebase للغة APL. كلمات عربية للغة APL تلف حزمة bridgebase.",
+ "description": "التعامل مع عدة قواعد بيانات بأسماء عربية: جلسات TigerBeetle وRedis ومصادقة البوابة.",
  "entry": "bridgebase_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
